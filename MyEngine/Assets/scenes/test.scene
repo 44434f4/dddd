@@ -1,0 +1,72 @@
+{
+  "entities": [
+    {
+      "components": {
+        "SpriteRenderer": {
+          "color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "height": 0.0,
+          "texture": "src/assets/test.jpg",
+          "width": 0.0
+        }
+      },
+      "id": 1,
+      "name": "Player",
+      "transform": {
+        "positionX": 18.0,
+        "positionY": -108.0,
+        "rotation": 0.0,
+        "scaleX": 0.30000001192092896,
+        "scaleY": 0.2800000011920929
+      }
+    },
+    {
+      "components": {},
+      "id": 2,
+      "name": "Platform",
+      "transform": {
+        "positionX": -81.0,
+        "positionY": 82.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    },
+    {
+      "components": {},
+      "id": 3,
+      "name": "Wall",
+      "transform": {
+        "positionX": 137.0,
+        "positionY": 16.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    },
+    {
+      "components": {
+        "Camera2D": {
+          "isPrimary": true,
+          "positionX": 0.0,
+          "positionY": 0.0,
+          "zoom": 1.0
+        }
+      },
+      "id": 4,
+      "name": "Main Camera",
+      "transform": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    }
+  ],
+  "version": 1
+}

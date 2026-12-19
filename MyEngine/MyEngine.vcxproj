@@ -139,15 +139,38 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="src\Scene\Component.cpp" />
+    <ClCompile Include="src\Graphics\Renderer2D.cpp" />
+    <ClCompile Include="src\Graphics\Framebuffer.cpp" />
+    <ClCompile Include="src\Graphics\Texture.cpp" />
+    <ClCompile Include="src\Scene\Scene.cpp" />
+    <ClCompile Include="src\Scene\SceneSerializer.cpp" />
+    <ClCompile Include="src\Scene\Entity.cpp" />
+    <ClCompile Include="src\Core\EditorLayer.cpp" />
+    <ClCompile Include="src\Core\ContentBrowserPanel.cpp" />
     <ClCompile Include="src\Graphics\Renderer.cpp" />
     <ClCompile Include="src\Core\Application.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="src\Scene\Transform.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Scene\Component.h" />
+    <ClInclude Include="src\Graphics\Renderer2D.h" />
+    <ClInclude Include="src\Graphics\Framebuffer.h" />
+    <ClInclude Include="src\Scene\Camera2D.h" />
+    <ClInclude Include="src\Graphics\Color.h" />
+    <ClInclude Include="src\Graphics\Texture.h" />
+    <ClInclude Include="src\Scene\SpriteRenderer.h" />
+    <ClInclude Include="src\Scene\Scene.h" />
+    <ClInclude Include="src\Scene\SceneSerializer.h" />
+    <ClInclude Include="src\Scene\Entity.h" />
+    <ClInclude Include="src\Core\EditorLayer.h" />
+    <ClInclude Include="src\Core\ContentBrowserPanel.h" />
     <ClInclude Include="src\assets\shaders\shaders.h" />
     <ClInclude Include="src\Graphics\Renderer.h" />
     <ClInclude Include="src\Core\Application.h" />
     <ClInclude Include="src\includes.h" />
+    <ClInclude Include="src\Scene\Transform.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

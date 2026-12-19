@@ -9,8 +9,9 @@ class Application
 {
 	public:
 		static GLFWwindow* window;
-		static int initialize(int width, int height);
+		static bool initialize(int width, int height);
 		static void Run();
+		static void Shutdown();
 
 	
 };

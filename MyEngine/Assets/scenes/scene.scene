@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "components": {},
+      "id": 1,
+      "name": "Player",
+      "transform": {
+        "positionX": -332.0,
+        "positionY": -75.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    },
+    {
+      "components": {},
+      "id": 2,
+      "name": "Platform",
+      "transform": {
+        "positionX": -81.0,
+        "positionY": 82.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    },
+    {
+      "components": {},
+      "id": 3,
+      "name": "Wall",
+      "transform": {
+        "positionX": 137.0,
+        "positionY": 16.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    },
+    {
+      "components": {
+        "Camera2D": {
+          "isPrimary": true,
+          "positionX": 0.0,
+          "positionY": 0.0,
+          "zoom": 1.0
+        }
+      },
+      "id": 4,
+      "name": "Main Camera",
+      "transform": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0
+      }
+    }
+  ],
+  "version": 1
+}

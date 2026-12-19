@@ -4,8 +4,13 @@
 #include "src/Graphics/Renderer.h"
 
 int main() {
-	Application::initialize(800, 600);
-	Application::Run();
-		
+	if (!Application::initialize(800, 600))
+	{
+		return 1;
+	}
 
+	Application::Run();
+	Application::Shutdown();
+
+	return 0;
 }
